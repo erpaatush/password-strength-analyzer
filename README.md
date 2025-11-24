@@ -11,7 +11,7 @@ Evaluates your password using:
 ✔ Color-coded strength levels  
 ✔ Security improvement suggestions  
 
-## How to Run
+How to Run
 1. Install Python 3.8+
 2. Download `password_strength_v2.py`
 3. Run: `python password_strength_v2.py`
